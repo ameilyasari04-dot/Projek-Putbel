@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshClean Laundry</title>
+    <meta name="description" content="Layanan laundry profesional dengan kualitas terbaik. Cucian bersih, wangi, dan rapi dalam hitungan jam.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<style>
+    :root {
+  --bs-primary: #3b82f6;
+  --bs-success: #14b8a6; 
+  --bs-info: #b8d1f2;
+}
+
+.bg-info-light {
+  background-color: #f0fdfa;
+}
+
+.text-primary-emphasis {
+  color: #1e40af;
+}
+
+.text-accent {
+  color: var(--bs-success);
+}
+
+.hero-section {
+  background: linear-gradient(
+    135deg,
+    var(--bs-info) 0%,
+    white 50%,
+    #f0fdfa 100%
+  );
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.hero-card {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(5px);
+  border: none;
+}
+
+.pricing-card-popular {
+  border: 2px solid var(--bs-primary);
+  transform: scale(1.05);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-img-top {
+  height: 420px;
+  object-fit: cover;
+}
+
+</style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" tabindex="0">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top" id="mainNav">
+        <div class="container-fluid container-lg">
+           <a class="navbar-brand d-flex align-items-center" href="#">
+    <img src="https://i.pinimg.com/736x/f1/41/db/f141db0f0332048edf9bd243a6a1212b.jpg" alt="Logo FreshClean" style="height: 40px;" class="me-2">
+    <span class="fw-semibold text-dark">FreshClean Laundry</span>
+           </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+              <ul class="navbar-nav me-3">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="#layanan">Service</a></li>
+                <li class="nav-item"><a class="nav-link" href="#portfolio">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="#harga">Price</a></li>
+                <li class="nav-item"><a class="nav-link" href="#kontak">Contact Us</a></li>
+            </ul>
+            <a href="#harga" class="btn btn-primary">Pesan Sekarang</a>
+        </div>
+    </div>
+</nav>
+
+    <section id="home" class="hero-section">
+        <div class="container-fluid container-lg">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mb-3 p-2">
+                        <i class="bi bi-stars me-1"></i> Layanan Laundry Terpercaya
+                    </span>
+                    <h1 class="display-5 fw-bolder text-dark mb-3">
+                        Pakaian Bersih & Wangi dalam 24 Jam
+                    </h1>
+                    <p class="lead text-muted mb-4">
+                        Kami menyediakan layanan laundry profesional dengan teknologi modern dan deterjen ramah lingkungan. Hemat waktu Anda, percayakan cucian kepada kami!
+                    </p>
+                    <div class="d-grid gap-3 d-sm-flex justify-content-sm-start mb-4">
+                        <a href="#kontak" class="btn btn-primary btn-lg px-4">Pesan Sekarang</a>
+                        <a href="#layanan" class="btn btn-outline-primary btn-lg px-4">Pelajari Lebih Lanjut</a>
+                    </div>
+                    
+                    <div class="row text-center mt-5">
+                        <div class="col-4">
+                            <h4 class="fw-bold mb-0 text-primary">1000+</h4>
+                            <p class="text-muted small">Pelanggan</p>
+                        </div>
+                        <div class="col-4">
+                            <h4 class="fw-bold mb-0 text-primary">24 Jam</h4>
+                            <p class="text-muted small">Pengerjaan</p>
+                        </div>
+                        <div class="col-4">
+                            <h4 class="fw-bold mb-0 text-primary">100%</h4>
+                            <p class="text-muted small">Kepuasan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div id="laundryCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+
+                        <div class="carousel-indicators">
+                            <button data-bs-target="#laundryCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button data-bs-target="#laundryCarousel" data-bs-slide-to="1"></button>
+                            <button data-bs-target="#laundryCarousel" data-bs-slide-to="2"></button>
+                        </div>
+
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://i.pinimg.com/1200x/d2/c1/ce/d2c1ced94f3e3a3d8b83372f511af69a.jpg"
+                                     class="d-block w-100" style="height:500px; object-fit:cover;">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="https://i.pinimg.com/736x/9e/94/40/9e9440f517426bd1e3c740ad82bba55a.jpg"
+                                     class="d-block w-100" style="height:500px; object-fit:cover;">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="https://i.pinimg.com/736x/64/2c/33/642c330d7dbdfe6c722265a71f524461.jpg"
+                                     class="d-block w-100" style="height:500px; object-fit:cover;">
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" data-bs-target="#laundryCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" data-bs-target="#laundryCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="about" class="py-5">
+    <div class="container-lg">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-dark">Tentang FreshClean Laundry</h2>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0 ps-md-0">
+                <img src="https://i.pinimg.com/1200x/8e/ce/96/8ece96110a79edb795cb2c0a72517192.jpg"
+                     class="img-fluid w-75 rounded-4 shadow ms-md-3"
+                     alt="FreshClean Laundry">
+            </div>
+
+            <div class="col-md-6">
+                <div class="mx-auto" style="max-width: 520px;">
+                    <p class="lead text-muted mb-3 text-md-start text-center">
+                        Kami adalah layanan laundry yang berkomitmen memberikan hasil cucian
+                        yang bersih, wangi, dan rapi dengan pelayanan yang cepat dan terpercaya.
+                    </p>
+
+                    <p class="text-muted text-md-start text-center mb-3">
+                        Menggunakan peralatan modern serta deterjen berkualitas, kami menjaga
+                        kebersihan dan keamanan setiap pakaian pelanggan.
+                    </p>
+
+                    <ul class="list-unstyled text-muted text-md-start text-center mb-0">
+                        <li>✓ Pelayanan cepat dan profesional</li>
+                        <li>✓ Deterjen ramah lingkungan</li>
+                        <li>✓ Harga terjangkau</li>
+                        <li>✓ Kepuasan pelanggan prioritas utama</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+    <section id="layanan" class="py-5 py-md-5">
+        <div class="container-fluid container-lg">
+            <div class="text-center mb-5">
+                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mb-3 p-2">
+                    <i class="layanan"></i> Layanan Kami
+                </span>
+                <h2 class="fw-bold text-dark mb-3">Solusi Lengkap untuk Kebutuhan Laundry Anda</h2>
+               <div style="max-width: 650px; margin: 0 auto; background-color: #def5ef; padding: 25px;
+                           border-radius: 12px; margin-top: 40px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    <p class="lead text-muted"
+       style="text-align: justify; line-height: 1.8; font-size: 1.1rem; margin: 0;">
+                    Kami menyediakan layanan laundry profesional dengan mengutamakan 
+                    kebersihan, kualitas, dan ketepatan waktu. Setiap pakaian dicuci 
+                    menggunakan deterjen berkualitas tinggi dan ditangani oleh tenaga 
+                    berpengalaman agar tetap bersih, wangi, dan terawat. Kami melayani 
+                    cuci kiloan, cuci satuan, setrika rapi, serta layanan express untuk 
+                    kebutuhan mendesak. Dengan proses yang higienis dan pelayanan ramah, 
+                    kami siap menjadi solusi terbaik untuk kebutuhan laundry Anda sehari-hari.
+                </p>
+            </div>
+        </div>
+      <div class="row row-cols-1 row-cols-md-3 g-4 mt-4">
+      </section>
+
+      <section id="portfolio" class="py-5 bg-md-5">
+    <div class="container-fluid container-lg">
+        <div class="text-center mb-5">
+        <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mb-3 p-2">
+        <i class="layanan"></i> Galeri
+        </span>
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="https://i.pinimg.com/1200x/85/16/96/851696dcf18248fc8c4845124dc9f7bd.jpg"
+                 class="card-img-top" alt="Cuci Kering">
+            <div class="card-body text-center">
+                <h5 class="fw-bold">Cuci & Kering</h5>
+                <p class="text-muted small mb-0">
+                    Proses pencucian bersih dengan mesin modern dan higienis.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="https://i.pinimg.com/736x/a7/ad/5b/a7ad5bd0f87d44673b6bac47e4577602.jpg"
+                 class="card-img-top" alt="Setrika Rapi">
+            <div class="card-body text-center">
+                <h5 class="fw-bold">Setrika Rapi</h5>
+                <p class="text-muted small mb-0">
+                    Setrika rapi dan halus, siap langsung dipakai.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <div class="card h-100 shadow-sm border-0">
+            <img src="https://i.pinimg.com/736x/56/ba/c7/56bac72bca5d4d8f0f994cf14d865d62.jpg"
+                 class="card-img-top" alt="Antar Jemput">
+            <div class="card-body text-center">
+                <h5 class="fw-bold">Antar Jemput</h5>
+                <p class="text-muted small mb-0">
+                    Layanan antar jemput gratis untuk paket tertentu.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+    </section>
+
+    <section id="harga" class="py-5 py-md-5 bg-info-light">
+        <div class="container-fluid container-lg">
+            <div class="text-center mb-5">
+                <span class="badge rounded-pill bg-success-subtle text-accent mb-3 p-2">
+                    <i class="paket"></i> Paket Harga
+                </span>
+                <h2 class="fw-bold text-dark mb-3">Pilih Paket yang Sesuai dengan Kebutuhan Anda</h2>
+                <p class="lead text-muted mx-auto" style="max-width: 600px;">
+                    Harga terjangkau dengan kualitas premium untuk semua kalangan
+                </p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+                <div class="col">
+                    <div class="card h-100 text-center border-2 border-light-subtle shadow-sm">
+                        <div class="card-body card-body-packages p-4">
+                            <h3 class="fw-bold mb-3">Paket Reguler</h3>
+                            <div class="d-flex align-items-end justify-content-center mb-4">
+                                <span class="text-muted me-1">Rp</span>
+                                <h2 class="display-4 fw-bolder text-primary mb-0">5.000</h2>
+                                <span class="text-muted ms-1">/kg</span>
+                            </div>
+                            <p class="text-muted small mb-4">Cocok untuk kebutuhan sehari-hari</p>
+                            
+                            <ul class="list-unstyled text-start mx-auto" style="max-width: 200px;">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Cuci Bersih</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Pengering</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Pewangi Gratis</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Dilipat Rapi</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Selesai 2-3 hari</li>
+                            </ul>
+                            <a href="#kontak" class="btn btn-outline-secondary mt-3 w-100">Pilih Paket</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 text-center pricing-card-popular shadow-lg">
+                        <div class="card-body card-body-packages p-4">
+                            <h3 class="fw-bold mb-3">Paket Express</h3>
+                            <div class="d-flex align-items-end justify-content-center mb-4">
+                                <span class="text-muted me-1">Rp</span>
+                                <h2 class="display-4 fw-bolder text-primary mb-0">8.000</h2>
+                                <span class="text-muted ms-1">/kg</span>
+                            </div>
+                            <p class="text-muted small mb-4">Untuk anda yang butuh cepat</p>
+                            
+                            <ul class="list-unstyled text-start mx-auto" style="max-width: 200px;">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Cuci Bersih Premium</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Pengering</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Pewangi Premium</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Dilipat Rapi</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Selesai 1 hari</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Antar Jemput Gratis</li>
+                            </ul>
+                            <a href="#kontak" class="btn btn-primary mt-3 w-100">Pilih Paket</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 text-center border-2 border-light-subtle shadow-sm">
+                        <div class="card-body card-body-packages p-4">
+                            <h3 class="fw-bold mb-3">Paket Premium</h3>
+                            <div class="d-flex align-items-end justify-content-center mb-4">
+                                <span class="text-muted me-1">Rp</span>
+                                <h2 class="display-4 fw-bolder text-primary mb-0">12.000</h2>
+                                <span class="text-muted ms-1">/kg</span>
+                            </div>
+                            <p class="text-muted small mb-4">Layanan terbaik dengan setrika</p>
+                            
+                            <ul class="list-unstyled text-start mx-auto" style="max-width: 200px;">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Cuci Bersih Maksimal</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Setrika Rapi</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Pewangi Premium</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Digantung di Hanger</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Selesai 1 hari</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Antar Jemput Gratis</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-accent me-2"></i> Asuransi Cucian</li>
+                            </ul>
+                            <a href="#kontak" class="btn btn-outline-secondary mt-3 w-100">Pilih Paket</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-5 py-md-5">
+        <div class="container-fluid container-lg">
+            <div class="text-center mb-5">
+                <span class="badge rounded-pill bg-primary-subtle text-primary-emphasis mb-3 p-2">
+                    <i class="faq">FAQ</i> 
+                </span>
+                <h2 class="fw-bold text-dark mb-3">Pertanyaan yang Sering Diajukan</h2>
+                <p class="lead text-muted mx-auto" style="max-width: 600px;">
+                    Temukan jawaban untuk pertanyaan umum tentang layanan kami.
+                </p>
+            </div>
+
+            <div class="accordion mx-auto" id="faqAccordion" style="max-width: 800px;">
+                <div class="accordion-item shadow-sm mb-3 rounded-3">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Berapa lama waktu pengerjaan laundry?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body text-muted">
+                            Waktu pengerjaan bervariasi tergantung paket yang dipilih. Paket Reguler 2-3 hari, Paket Express dan Premium 1 hari (24 jam). Untuk layanan kilat bisa selesai dalam 6 jam dengan tambahan biaya.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item shadow-sm mb-3 rounded-3">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Apakah ada layanan antar jemput?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body text-muted">
+                            Ya, kami menyediakan layanan antar jemput gratis untuk Paket Express dan Premium dalam radius 5 km. Untuk Paket Reguler dan area di luar radius tersebut akan dikenakan biaya tambahan.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item shadow-sm mb-3 rounded-3">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Bagaimana jika ada pakaian yang rusak?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body text-muted">
+                            Kami sangat teliti dalam proses pencucian. Namun jika terjadi kerusakan yang disebabkan oleh kelalaian kami, akan ada kompensasi sesuai kesepakatan. Untuk Paket Premium sudah termasuk asuransi cucian.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section id="kontak" class="py-5 bg-light">
+    <div class="container-lg">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+
+        <div class="card border-0 shadow-lg rounded-4">
+            <div class="card-body p-5">
+                <div class="text-center mb-4">
+                    <h3 class="fw-bold text-dark">Hubungi Kami</h3>
+                    <p class="text-muted mb-0">
+                        Jangan ragu untuk menghubungi kami untuk informasi lebih lanjut
+                    </p>
+        </div>
+
+        <div class="mb-4">
+            <div class="d-flex align-items-start mb-3">
+                <i class="bi bi-telephone-fill fs-5 text-primary me-3"></i>
+            <div>
+                <div class="fw-semibold text-dark">Telepon</div>
+                <div class="text-muted">0838-1256-7890</div>
+        </div>
+            </div>
+
+        <div class="d-flex align-items-start mb-3">
+            <i class="bi bi-envelope-fill fs-5 text-primary me-3"></i>
+        <div>
+            <div class="fw-semibold text-dark">Email</div>
+            <div class="text-muted">bella4100@gmail.com</div>
+        </div>
+        </div>
+
+        <div class="d-flex align-items-start">
+            <i class="bi bi-geo-alt-fill fs-5 text-primary me-3"></i>
+        <div>
+            <div class="fw-semibold text-dark">Alamat</div>
+            <div class="text-muted">
+            Jl. Mawar No.25, Bandung
+        </div>
+            </div>
+            </div>
+        </div>
+        <hr>
+          <div>
+                <h5 class="fw-bold text-dark mb-3">Jam Operasional</h5>
+                    <div class="d-flex justify-content-between text-muted mb-2">
+                <span>Senin - Sabtu</span>
+            <span>08.00 - 20.00 WIB</span>
+        </div>
+
+            <div class="d-flex justify-content-between text-muted">
+                <span>Minggu</span>
+                <span>09.00 - 17.00 WIB</span>
+        </div>
+            </div>
+              </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+   <section id="form-pesan" class="py-5 bg-light">
+    <div class="container-fluid container-lg">
+        <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+
+    <div class="card shadow-sm border-0 rounded-4">
+    <div class="card-body p-4 px-4">
+    <h3 class="fw-bold text-center mb-4 text-dark">Kirim Pesan</h3>
+        <form>
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Nama</label>
+                <input type="text" class="form-control" placeholder="Masukkan nama Anda">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Email</label>
+                <input type="email" class="form-control" placeholder="email@example.com">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Pesan</label>
+                <textarea class="form-control" rows="4" placeholder="Tulis pesan Anda di sini"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 py-2">
+                <i class="bi bi-send-fill me-2"></i>Kirim Pesan
+            </button>
+        </form>
+
+        </div>
+        </div>
+        </div>
+    </div>
+    </div>
+</section>
+
+    <footer class="py-3 bg-white text-center">
+        <p class="mb-0 text-muted small">&copy; 2025 FreshClean Laundry | Putri Bella Nopriyani</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
